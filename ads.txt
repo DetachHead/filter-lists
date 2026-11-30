@@ -122,6 +122,7 @@ chatgpt.com##[data-conversation-ads-supplement]
 browsererrors.net##aside:has(>small:has-text(/^Advertisement$/))
 distrosea.com##a[rel=sponsored]
 x.com##li:has(.bg-brand)
+x.com##li:has(a:has-text(/^Ad from /))
 ||assets.msn.com/content/v1/cms/api/amp/Document/*$domain=bing.com
 ||media.ethicalads.io/media/client/ethicalads.min.js
 
