@@ -64,6 +64,7 @@ www.facebook.com##div:has(>h3)>div:not([class])>div:has(span:has-text(/^Sponsore
 stackoverflow.com##li.s-sidebarwidget--item:has(>div>div:has-text(/^sponsored post$/))
 dev.to##.crayons-layout__comments-billboard
 dev.to##.js-billboard-container:has(span:has-text(/^Promoted$/))
+www.google.com##span>div[data-sfc-root]:has(span:has-text(/^Sponsored$/))
 ! google hotels
 www.google.com##:xpath(//span[@id='overview']//c-wiz[@data-lrt][.//span[normalize-space(.)='Sponsored·']])
 www.google.com##:xpath(//div[./a[@data-force-new-tab] and .//span[normalize-space(.)='Sponsored·']])
